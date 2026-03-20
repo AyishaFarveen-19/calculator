@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('background-img.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.calculator {
+    width: 300px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 15px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+#display {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+}
+
+.btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 0;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 18px;
+} 
+
+/* Number buttons */
+.btn.number {
+    background: #d3d3d3;
+    color: black;
+}
+
+/* Operator buttons */
+.btn.operator {
+    background: #444444;
+    color: white;
+}
+
+/* Equal button */
+.btn.equal {
+    background: #434242;
+    color: white;
+    font-weight: bold;
+}
+
+/* Clear button */
+.btn.clear {
+    background: #434242;
+    color: white;
+    font-weight: bold;
+}
+
+/* Back button */
+.btn.back {
+background: #434242;
+color: white;
+font-weight: bold;
+}
+
+/* Number buttons hover */
+.btn.number:hover {
+background: #bfbfbf;
+}
+
+/* Operator buttons hover */
+.btn.operator:hover {
+background: #2f2f2f;
+}
+
+/* Equal button hover */
+.btn.equal:hover {
+background: #2b2b2b;
+}
+
+/* Clear button hover */
+.btn.clear:hover {
+background: #2f2e2e;
+}
+
+/* Backspace button hover */
+.btn.back:hover {
+background: #2b2b2b;
+}
+
+.btn {
+transition: background-color 0.2s ease, box-shadow 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.btn:active {
+transform: scale(0.94);
+box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+.top-actions {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.btn.clear,
+.btn.back {
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+}
